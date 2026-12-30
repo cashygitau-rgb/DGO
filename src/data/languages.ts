@@ -15,8 +15,8 @@ export interface LoveNote {
 }
 
 export const TOTAL_PHRASES = 22186;
-export const ANNIVERSARY_DATE_LABEL = "12 December 2025";
-export const ANNIVERSARY_ISO = "2025-12-12T00:00:00";
+export const ANNIVERSARY_DATE_LABEL = "15 December 2025";
+export const ANNIVERSARY_ISO = "2025-12-15T00:00:00";
 export const SIGNATURE_URL = "https://Gracefaith.github.io/DGO/";
 export const EMBLEM_PHOTO_URL = "./src/assets/images/emblem_190e_rose_1798635690210.jpg";
 

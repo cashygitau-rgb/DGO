@@ -236,7 +236,7 @@ export default function App() {
       lines.push({ id: 3, tag: "gold", prefix: "·", text: `anniversary lock: ${ANNIVERSARY_DATE_LABEL} (${together.days} days and counting)` });
     }
     if (t >= 4.0) {
-      lines.push({ id: 4, tag: "ok", prefix: "✓", text: "livery etched: ALWAYS & FOREVER // DGO · 12 · 12 · 2025" });
+      lines.push({ id: 4, tag: "ok", prefix: "✓", text: "livery etched: ALWAYS & FOREVER // DGO · 15 · 12 · 2025" });
     }
     if (t >= 6.5) {
       const sampleIdx = Math.min(

@@ -178,7 +178,7 @@ function findTriangle(tris: TriangleSample[], target: number): TriangleSample {
 
 export function buildWovenPhrases(surfaceMeshes: THREE.Mesh[]): WovenPhrasesRig {
   const group = new THREE.Group();
-  const rand = mulberry32(12122025); // anniversary seed: 12 December 2025!
+  const rand = mulberry32(15122025); // anniversary seed: 15 December 2025!
 
   const { tris, totalArea } = sampleSurfaceTriangles(surfaceMeshes);
 

@@ -91,7 +91,7 @@ function createLicensePlateTexture(
   ctx.font = "700 18px 'JetBrains Mono', monospace";
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
-  ctx.fillText("12·12", 43, 64);
+  ctx.fillText("15·12", 43, 64);
 
   ctx.fillStyle = darkMode ? "#f5f4ee" : "#111216";
   ctx.font = "700 58px 'Plus Jakarta Sans', sans-serif";
@@ -486,13 +486,13 @@ export function buildMercedes190E(maxAnisotropy: number): CarAssembly {
     createLicensePlateTexture("DGO · 190E", "ALWAYS & FOREVER", maxAnisotropy, false)
   );
   const plateRearTex = trackTex(
-    createLicensePlateTexture("12 DEC 25", "GRACE ♡ DAVID", maxAnisotropy, true)
+    createLicensePlateTexture("15 DEC 25", "GRACE ♡ DAVID", maxAnisotropy, true)
   );
   const sideWhiteTex = trackTex(
-    createSideLiveryTexture("ALWAYS & FOREVER", "12 · 12 · 2025", true, maxAnisotropy)
+    createSideLiveryTexture("ALWAYS & FOREVER", "15 · 12 · 2025", true, maxAnisotropy)
   );
   const sideBlackTex = trackTex(
-    createSideLiveryTexture("MY TWIN FOREVER", "12 · 12 · 2025", false, maxAnisotropy)
+    createSideLiveryTexture("MY TWIN FOREVER", "15 · 12 · 2025", false, maxAnisotropy)
   );
   const underglowTex = trackTex(createUnderglowTexture());
   const floorTex = trackTex(createFloorGridTexture(maxAnisotropy));
@@ -720,7 +720,7 @@ export function buildMercedes190E(maxAnisotropy: number): CarAssembly {
     bodyGroup.add(rocker);
   }
 
-  // Lower door livery decals ("ALWAYS & FOREVER" / "MY TWIN FOREVER" · 12 · 12 · 2025)
+  // Lower door livery decals ("ALWAYS & FOREVER" / "MY TWIN FOREVER" · 15 · 12 · 2025)
   const decalGeo = trackGeo(new THREE.PlaneGeometry(1.62, 0.4));
   const decalWhiteSide = new THREE.Mesh(
     decalGeo,
